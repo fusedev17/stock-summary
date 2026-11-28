@@ -42,3 +42,4 @@ CLAUDE.md                 # คำสั่งประจำโปรเจก�
 
 รายละเอียดทั้งหมดอยู่ใน `.claude/skills/nuxt-frontend-craft/SKILL.md`
 # stock-summary
+# stock-summary
