@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* Design tokens — change these first, then use the classes everywhere. */
+@theme {
+  --font-sans: "IBM Plex Sans Thai", ui-sans-serif, system-ui, sans-serif;
+
+  /* One radius for the whole app */
+  --radius-ui: 0.5rem;
+
+  /* Primary (#4534f0) — used for the "ซื้อ" side and main actions */
+  --color-primary-50: color-mix(in oklab, #4534f0 6%, white);
+  --color-primary-100: color-mix(in oklab, #4534f0 12%, white);
+  --color-primary-200: color-mix(in oklab, #4534f0 25%, white);
+  --color-primary-300: color-mix(in oklab, #4534f0 45%, white);
+  --color-primary-400: color-mix(in oklab, #4534f0 70%, white);
+  --color-primary-500: color-mix(in oklab, #4534f0 85%, white);
+  --color-primary-600: #4534f0;
+  --color-primary-700: color-mix(in oklab, #4534f0 82%, black);
+  --color-primary-800: color-mix(in oklab, #4534f0 65%, black);
+  --color-primary-900: color-mix(in oklab, #4534f0 48%, black);
+  --color-primary-950: color-mix(in oklab, #4534f0 30%, black);
+
+  /* Secondary (#b42996) — used for the "ขาย" side */
+  --color-secondary-50: color-mix(in oklab, #b42996 6%, white);
+  --color-secondary-100: color-mix(in oklab, #b42996 12%, white);
+  --color-secondary-200: color-mix(in oklab, #b42996 25%, white);
+  --color-secondary-300: color-mix(in oklab, #b42996 45%, white);
+  --color-secondary-400: color-mix(in oklab, #b42996 70%, white);
+  --color-secondary-500: color-mix(in oklab, #b42996 85%, white);
+  --color-secondary-600: #b42996;
+  --color-secondary-700: color-mix(in oklab, #b42996 82%, black);
+  --color-secondary-800: color-mix(in oklab, #b42996 65%, black);
+  --color-secondary-900: color-mix(in oklab, #b42996 48%, black);
+  --color-secondary-950: color-mix(in oklab, #b42996 30%, black);
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-100 text-zinc-900 leading-relaxed antialiased dark:bg-zinc-950 dark:text-zinc-100;
+  }
+}
