@@ -41,3 +41,4 @@ CLAUDE.md                 # คำสั่งประจำโปรเจก�
 4. `app/pages/assets/index.vue` และ `app/components/asset/*`
 
 รายละเอียดทั้งหมดอยู่ใน `.claude/skills/nuxt-frontend-craft/SKILL.md`
+# stock-summary
